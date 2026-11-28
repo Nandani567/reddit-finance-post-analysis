@@ -1,7 +1,7 @@
 #    Reddit financial post
 
 ##  Introduction
-this dataset is a reddit financial post where we reat the post about finance of the company apple in this dataset i study about the finance 
+this dataset is a reddit financial post where we read the post about finance of the company apple in this dataset i study about the finance 
 post about the company is real or number of comment on the post. 
 
 ## DATASET SOURCE: 
